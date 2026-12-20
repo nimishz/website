@@ -1,0 +1,38 @@
+# Puts the website live on GitHub Pages (www.nimishu.com) every time a new
+# version arrives from the Mac. The spreadsheet and tools never leave the Mac.
+name: Publish website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# If several saves arrive close together, finish the current one and then
+# publish only the newest.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Collect the site's files
+        run: |
+          mkdir _site
+          rsync -a --exclude='.*' --exclude='_site' --exclude='README.md' ./ _site/
+          ls -R _site | head -50
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

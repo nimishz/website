@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ===== SEO ===== -->
+  <title>My library — Nimish Ugemuge</title>
+  <meta name="description" content="Nimish Ugemuge’s notes and takeaways from books on risk, decision-making and the way the world works, plus a shelf of favourite fiction." />
+  <meta name="author" content="Nimish Ugemuge" />
+  <meta name="theme-color" content="#FBF7F1" />
+
+  <!-- Social share preview (LinkedIn, X, iMessage, Slack) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="My library — Nimish Ugemuge" />
+  <meta property="og:description" content="Notes and takeaways from books on risk, decision-making and the way the world works, plus a shelf of favourite fiction." />
+  <!-- AUTO:links — web address and preview picture, from the Site text tab of content/Website content.xlsx -->
+  <link rel="canonical" href="https://www.nimishu.com/library.html" />
+  <meta property="og:url" content="https://www.nimishu.com/library.html" />
+  <meta property="og:image" content="https://www.nimishu.com/images/og-image.jpg" />
+  <!-- /AUTO:links -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <!-- ===== Fonts: Fraunces (headings) + Inter (body) + Parisienne (your name) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Lets CSS know JS is on before first paint (prevents a flash on scroll animations) -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =========================================================
+       HEADER / NAV
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Nimish Ugemuge — home">
+        <img class="brand-mark" src="images/logo-avatar.jpg" alt="" width="40" height="40" />
+        <span class="brand-name">Nimish Ugemuge</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="life.html">Life</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="library.html" aria-current="page">My library</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <!-- RÉSUMÉ LINK -->
+          <a class="btn btn-ghost btn-sm" data-link="resume" href="files/Nimish_Ugemuge_Resume.pdf" download>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
+            Résumé
+          </a>
+          <!-- BOOKING LINK -->
+          <a class="btn btn-primary btn-sm nav-cta" data-link="booking" href="https://calendly.com/nimishugemuge/30min" target="_blank" rel="noopener">
+            <span data-content="booking-header">Book a call</span>
+          </a>
+        </div>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="life.html">Life</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="library.html" aria-current="page">My library</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <!-- BOOKING LINK -->
+      <a class="btn btn-primary btn-block" data-link="booking" href="https://calendly.com/nimishugemuge/30min" target="_blank" rel="noopener">
+        <span data-content="booking-menu">Book a free consultation</span>
+      </a>
+      <!-- RÉSUMÉ LINK -->
+      <a class="btn btn-ghost btn-block mobile-resume" data-link="resume" href="files/Nimish_Ugemuge_Resume.pdf" download>
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
+        Download résumé
+      </a>
+      <p class="mobile-menu-note">📍 New York · EST</p>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =========================================================
+         MY LIBRARY: the bookshelf
+         The books come from the Books tab of content/Website content.xlsx.
+         Spine height, width and colour are set automatically.
+         ========================================================= -->
+    <section class="section page-intro" id="library" aria-labelledby="reading-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">My library</p>
+          <h1 id="reading-title" class="section-title">What I’m <em>reading &amp; learning.</em></h1>
+          <p class="section-lead">Notes and takeaways from books on risk, decision-making and the way the world works, plus a shelf of fiction below.</p>
+          <nav class="library-jump" aria-label="Library shelves">
+            <a href="#nonfiction">Non-fiction</a>
+            <a href="#fiction">Fiction</a>
+          </nav>
+        </header>
+
+        <div class="bookcase reveal" id="nonfiction">
+          <div class="bookcase-top">
+            <p class="bookcase-label">Non-fiction <span class="bookcase-count" data-book-count></span></p>
+            <!-- Topic tabs are built automatically from each book's data-topic -->
+            <div class="shelf-filters" role="group" aria-label="Filter books by topic" data-shelf-filters></div>
+          </div>
+
+          <div class="shelf">
+            <ul class="shelf-books" aria-label="Books on my shelf">
+              <li class="shelf-bookend" aria-hidden="true"></li>
+
+              <!-- AUTO:books — from the Books tab of content/Website content.xlsx -->
+              <li class="book" data-topic="Risk" data-status="Currently reading">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: the idea from this book that stuck with you most.</p>
+                  <ul>
+                    <li>Key idea #1, and how it applies to risk management.</li>
+                    <li>Key idea #2, with an example from your own work.</li>
+                    <li>A favorite quote, or a question it left you with.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="book" data-topic="Decision-making" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: the idea from this book that stuck with you most.</p>
+                  <ul>
+                    <li>Key idea #1, and how it applies to risk management.</li>
+                    <li>Key idea #2, with an example from your own work.</li>
+                    <li>A favorite quote, or a question it left you with.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="book" data-topic="Leadership" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: the idea from this book that stuck with you most.</p>
+                  <ul>
+                    <li>Key idea #1, and how it applies to risk management.</li>
+                    <li>Key idea #2, with an example from your own work.</li>
+                    <li>A favorite quote, or a question it left you with.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="book" data-topic="Risk" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: the idea from this book that stuck with you most.</p>
+                  <ul>
+                    <li>Key idea #1, and how it applies to risk management.</li>
+                    <li>Key idea #2, with an example from your own work.</li>
+                    <li>A favorite quote, or a question it left you with.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="book" data-topic="Decision-making" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: the idea from this book that stuck with you most.</p>
+                  <ul>
+                    <li>Key idea #1, and how it applies to risk management.</li>
+                    <li>Key idea #2, with an example from your own work.</li>
+                    <li>A favorite quote, or a question it left you with.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="book" data-topic="Leadership" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: the idea from this book that stuck with you most.</p>
+                  <ul>
+                    <li>Key idea #1, and how it applies to risk management.</li>
+                    <li>Key idea #2, with an example from your own work.</li>
+                    <li>A favorite quote, or a question it left you with.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="book" data-topic="Risk" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: the idea from this book that stuck with you most.</p>
+                  <ul>
+                    <li>Key idea #1, and how it applies to risk management.</li>
+                    <li>Key idea #2, with an example from your own work.</li>
+                    <li>A favorite quote, or a question it left you with.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="book" data-topic="Decision-making" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: the idea from this book that stuck with you most.</p>
+                  <ul>
+                    <li>Key idea #1, and how it applies to risk management.</li>
+                    <li>Key idea #2, with an example from your own work.</li>
+                    <li>A favorite quote, or a question it left you with.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="book" data-topic="Leadership" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: the idea from this book that stuck with you most.</p>
+                  <ul>
+                    <li>Key idea #1, and how it applies to risk management.</li>
+                    <li>Key idea #2, with an example from your own work.</li>
+                    <li>A favorite quote, or a question it left you with.</li>
+                  </ul>
+                </div>
+              </li>
+              <!-- /AUTO:books -->
+              <li class="shelf-bookend" aria-hidden="true"></li>
+
+              <!-- Decoration: a little plant at the end of the shelf -->
+              <li class="shelf-plant" aria-hidden="true">
+                <svg viewBox="0 0 80 120" width="80" height="120">
+                  <path d="M40 72c-2-18-14-30-30-34 4 16 14 28 30 34z" fill="#6E9B6F"/>
+                  <path d="M40 72c2-22 12-38 28-44-2 20-12 36-28 44z" fill="#4A7C59"/>
+                  <path d="M40 74c-6-24-2-46 8-60 6 18 2 40-8 60z" fill="#5E8A68"/>
+                  <path d="M40 76c-8-10-20-14-32-12 8 10 20 14 32 12z" fill="#3A6447"/>
+                  <path d="M40 76c8-12 20-16 32-14-8 10-20 16-32 14z" fill="#6E9B6F"/>
+                  <path d="M20 78h40l-5 40H25z" fill="#C8693F"/>
+                  <rect x="17" y="72" width="46" height="9" rx="2" fill="#D9804F"/>
+                  <path d="M25 118h30" stroke="#8E4627" stroke-width="2"/>
+                </svg>
+              </li>
+            </ul>
+          </div>
+
+          <p class="bookcase-hint">Pick a book to pull it off the shelf and read my notes.</p>
+
+          <!-- Notes panel: filled in by js/library.js when a book is picked -->
+          <div class="book-panel" id="book-panel" data-book-panel inert>
+            <div class="book-panel-inner">
+              <article class="book-panel-card" aria-labelledby="book-panel-title">
+                <div class="panel-cover" aria-hidden="true">
+                  <span class="panel-cover-topic"></span>
+                  <span class="panel-cover-title"></span>
+                  <span class="panel-cover-author"></span>
+                </div>
+                <div class="panel-body">
+                  <p class="panel-meta"><span class="post-tag"></span> <span class="panel-status"></span></p>
+                  <h2 class="panel-title" id="book-panel-title" tabindex="-1"></h2>
+                  <p class="panel-author"></p>
+                  <div class="panel-notes"></div>
+                  <div class="panel-nav">
+                    <button class="panel-step" type="button" data-step="-1" aria-label="Previous book">
+                      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+                    </button>
+                    <span class="panel-position"></span>
+                    <button class="panel-step" type="button" data-step="1" aria-label="Next book">
+                      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+                <button class="panel-close" type="button" aria-label="Close notes">
+                  <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FICTION: books step off the shelf as you scroll
+         The section stays on screen while you scroll; each novel in turn slides off
+         the shelf, turns to show its cover, and your notes appear beside it.
+         The novels come from the Fiction tab of content/Website content.xlsx.
+         ========================================================= -->
+    <section class="section fiction" id="fiction" aria-labelledby="fiction-title" data-fiction-section>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Fiction</p>
+          <h2 id="fiction-title" class="section-title">Stories that <em>stayed with me.</em></h2>
+          <p class="section-lead">The novels I read for the story. Keep scrolling and each one steps off the shelf.</p>
+        </header>
+      </div>
+
+      <div class="fiction-scroll" data-fiction>
+        <div class="fiction-stage">
+          <div class="container fiction-frame">
+            <div class="fiction-room">
+              <div class="fiction-top">
+                <p class="fiction-label">Fiction shelf <span data-fiction-count></span></p>
+                <!-- One dot per novel, made automatically: click to jump to it -->
+                <ol class="fiction-dots" aria-label="Jump to a book" data-fiction-dots></ol>
+              </div>
+
+              <div class="fiction-shelf">
+                <ul class="fiction-books" aria-label="Fiction on my shelf">
+                  <li class="shelf-bookend" aria-hidden="true"></li>
+
+              <!-- AUTO:fiction — from the Fiction tab of content/Website content.xlsx -->
+              <li class="fbook" data-genre="Genre" data-status="Currently reading">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: what this story left you with.</p>
+                  <ul>
+                    <li>A character, scene or line you still think about.</li>
+                    <li>Who you’d hand this book to, and why.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="fbook" data-genre="Genre" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: what this story left you with.</p>
+                  <ul>
+                    <li>A character, scene or line you still think about.</li>
+                    <li>Who you’d hand this book to, and why.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="fbook" data-genre="Genre" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: what this story left you with.</p>
+                  <ul>
+                    <li>A character, scene or line you still think about.</li>
+                    <li>Who you’d hand this book to, and why.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="fbook" data-genre="Genre" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: what this story left you with.</p>
+                  <ul>
+                    <li>A character, scene or line you still think about.</li>
+                    <li>Who you’d hand this book to, and why.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="fbook" data-genre="Genre" data-status="Finished">
+                <button class="book-spine" type="button">
+                  <span class="spine-title">Book title</span>
+                  <span class="spine-author">Author name</span>
+                </button>
+                <div class="book-notes" hidden>
+                  <p class="book-takeaway">Your one-line takeaway: what this story left you with.</p>
+                  <ul>
+                    <li>A character, scene or line you still think about.</li>
+                    <li>Who you’d hand this book to, and why.</li>
+                  </ul>
+                </div>
+              </li>
+              <!-- /AUTO:fiction -->
+
+                  <!-- Decoration: a stack of books with a cup of tea -->
+                  <li class="fiction-decor" aria-hidden="true">
+                    <svg viewBox="0 0 120 96" width="120" height="96">
+                      <path d="M74 22c0 7 4 10 4 16" stroke="#B9A88F" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
+                      <path d="M82 18c0 7 4 10 4 16" stroke="#B9A88F" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/>
+                      <path d="M64 40h30v8a15 15 0 0 1-15 15 15 15 0 0 1-15-15z" fill="#FFFDFA" stroke="#D9C9AE" stroke-width="1.5"/>
+                      <path d="M94 44h4a5 5 0 0 1 0 10h-5" fill="none" stroke="#D9C9AE" stroke-width="3"/>
+                      <rect x="58" y="62" width="44" height="3" rx="1.5" fill="#E3D5BE"/>
+                      <rect x="10" y="66" width="104" height="10" rx="2" fill="#2D6468"/>
+                      <rect x="10" y="66" width="104" height="2" fill="#E3B866" opacity=".7"/>
+                      <rect x="4" y="76" width="108" height="9" rx="2" fill="#B4532A"/>
+                      <rect x="96" y="76" width="4" height="9" fill="#E3B866" opacity=".8"/>
+                      <rect x="14" y="85" width="98" height="11" rx="2" fill="#EADFC8"/>
+                      <rect x="14" y="89" width="98" height="2" fill="#9A6A35" opacity=".6"/>
+                    </svg>
+                  </li>
+                </ul>
+              </div>
+
+              <p class="fiction-hint">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                Scroll to take a book off the shelf
+              </p>
+
+              <!-- Filled in by js/library.js: the cover that steps off the shelf, and your notes -->
+              <div class="fiction-spot">
+                <div class="panel-cover fiction-cover" aria-hidden="true">
+                  <span class="panel-cover-topic"></span>
+                  <span class="panel-cover-title"></span>
+                  <span class="panel-cover-author"></span>
+                </div>
+                <article class="fiction-card" aria-labelledby="fiction-card-title" inert>
+                  <p class="fiction-card-meta">
+                    <span class="fiction-step"></span>
+                    <span class="post-tag"></span>
+                    <span class="panel-status"></span>
+                  </p>
+                  <h3 class="fiction-card-title" id="fiction-card-title" tabindex="-1"></h3>
+                  <p class="panel-author"></p>
+                  <div class="panel-notes"></div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" aria-label="Nimish Ugemuge — home">
+          <img class="brand-mark" src="images/logo-avatar.jpg" alt="" width="40" height="40" loading="lazy" />
+          <span class="brand-name">Nimish Ugemuge</span>
+        </a>
+        <p class="muted">Risk consultant · New York (EST)</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="index.html#work">Work</a>
+        <a href="life.html">Life</a>
+        <a href="publications.html">Publications</a>
+        <a href="library.html" aria-current="page">My library</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <ul class="socials" aria-label="Social links">
+        <li>
+          <a href="https://www.linkedin.com/in/unimish/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v6M12 17v-6M12 13.8c0-1.6 1-2.8 2.5-2.8S17 12 17 13.6V17"/><circle class="fill" cx="8" cy="7.8" r="1.1"/></svg>
+            <span class="social-label">LinkedIn</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://medium.com/@uni.mish" target="_blank" rel="noopener" aria-label="Medium">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle class="fill" cx="7.5" cy="12" r="5"/><ellipse class="fill" cx="16.2" cy="12" rx="2.5" ry="4.7"/><ellipse class="fill" cx="20.6" cy="12" rx="1" ry="4.2"/></svg>
+            <span class="social-label">Medium</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.notion.com/@nimish" target="_blank" rel="noopener" aria-label="Notion Marketplace">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M9 16.5v-9l6 9v-9"/></svg>
+            <span class="social-label">Notion templates</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://buymeacoffee.com/nimish.cafe" target="_blank" rel="noopener" aria-label="Buy me a coffee">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9h11v5.5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V9z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8.5 3.5c-.6.8.6 1.7 0 2.5M12 3.5c-.6.8.6 1.7 0 2.5"/></svg>
+            <span class="social-label">Buy me a coffee</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Nimish Ugemuge. Made with ☕ in New York.</p>
+      <a href="#top" class="back-to-top">
+        Back to top
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/library.js" defer></script>
+</body>
+</html>

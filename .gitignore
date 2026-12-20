@@ -1,0 +1,7 @@
+# Only the website itself is published. These stay on this Mac:
+content/
+tools/
+.claude/
+.DS_Store
+.tmp-*
+~$*
