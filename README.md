@@ -1,5 +1,7 @@
 # Nimish Ugemuge — personal website
 
+Live at **https://www.nimishu.com**. Saving `content/Website content.xlsx` updates the pages on this Mac and publishes them there about a minute later.
+
 A fast static site built with HTML, CSS and a little JavaScript, with no dependencies and no build step. Open `index.html` in a browser, or drag the whole folder onto a host.
 
 ```
@@ -13,11 +15,14 @@ Website/
 ├── js/library.js               ← both shelves: spine styles, topic tabs, notes panel, fiction scroll animation
 ├── favicon.png                 ← browser-tab icon (your avatar)
 ├── apple-touch-icon.png        ← icon when saved to an iPhone home screen
+├── .github/workflows/publish.yml   ← tells GitHub how to put the site live (you won't need to touch it)
+├── CNAME                       ← the site's address (www.nimishu.com)
 ├── content/
 │   └── Website content.xlsx    ← YOUR TEXT: edit and save, and the pages update themselves
 ├── tools/
 │   ├── update_site.py          ← copies the spreadsheet into the pages
 │   ├── Turn on auto-update.command / Turn off auto-update.command
+│   ├── Update and publish now.command   ← publish by hand (e.g. after changing a page or picture directly)
 │   ├── update-log.txt          ← what each update changed, and anything to check
 │   └── og-image.html           ← source of the link-preview picture
 ├── files/
@@ -40,7 +45,7 @@ Website/
 
 ## Update the site from the spreadsheet
 
-Most of the text on the site comes from **`content/Website content.xlsx`**. Open it in Excel, change a yellow cell and save (⌘S). A few seconds later the pages update themselves and a "Website updated" notification appears; reload the page in your browser to see it. If something needs fixing (a misspelt picture name, a row with no title), the notification says which tab and row, and the rest still updates.
+Most of the text on the site comes from **`content/Website content.xlsx`**. Open it in Excel, change a yellow cell and save (⌘S). A few seconds later the pages update themselves and a "Website updated and published" notification appears. The change is live on www.nimishu.com about a minute after that (reload the page; if it still looks old, your browser may be showing a saved copy for a few minutes). If something needs fixing (a misspelt picture name, a row with no title), the notification says which tab and row, and the rest still updates.
 
 | Tab | What it controls |
 |---|---|
@@ -58,7 +63,7 @@ Most of the text on the site comes from **`content/Website content.xlsx`**. Open
 
 **How it runs.** A small background job on this Mac (`tools/com.nimishu.website-update.plist`, installed in `~/Library/LaunchAgents`) watches the `content` folder and runs `tools/update_site.py` when it changes. Double-click `tools/Turn off auto-update.command` to stop it, or `Turn on auto-update.command` to start it again. To run an update by hand, open Terminal in the website folder and type `python3 tools/update_site.py`. It uses the Python at `/Library/Frameworks/Python.framework/Versions/3.14/`; if you remove that Python, update the path in the `.plist` file and turn auto-update on again.
 
-**Going live.** Saving updates the files on this Mac. Once the site is online, upload the changed pages again to publish your edits (see "Publish it" below).
+**Publishing.** After updating the pages, the same job sends everything that changed in the website folder (pages, pictures, the résumé) to GitHub, which puts it live. That includes pages or pictures you changed by hand. If you're offline, the notification says "updated on this Mac only", and it publishes with your next save, or double-click `tools/Update and publish now.command`. Every published version is kept, so nothing is ever lost.
 
 ## Pages
 
@@ -142,10 +147,15 @@ python3 -m http.server 4321
 
 Then open http://localhost:4321.
 
-## Publish it (free options)
+## Where the site lives
 
-- **Netlify Drop** (easiest): go to app.netlify.com/drop and drag this folder in. You get a live URL in seconds, and you can add a custom domain later.
-- **GitHub Pages:** push the folder to a repo, then turn on Settings → Pages.
-- **Vercel / Cloudflare Pages:** import the repo. No build command is needed, and the output directory is `/`.
+| Piece | Where | Notes |
+|---|---|---|
+| Website files | GitHub repository `nimishz/website` (public) | Each save becomes a new version there. The `content` and `tools` folders and this README are not published. |
+| Hosting | GitHub Pages (free), set to publish with **GitHub Actions** | Settings → Pages. History of every publish: the repository's **Actions** tab. |
+| Domain | Hostinger (nimishu.com, renews 20 Dec 2029) | DNS records: four `A` records for `@` → 185.199.108.153, .109.153, .110.153, .111.153 and a `CNAME` for `www` → `nimishz.github.io`. Don't change these, or the site goes offline. |
+| Publishing key | `~/.ssh/nimishu_website_deploy` on this Mac | Lets this Mac update that one repository. It's listed in the repository under Settings → Deploy keys. |
 
-Your domain (www.nimishu.com) and the link-preview picture are already set on the **Site text** tab, so Google and LinkedIn get the right address and picture once the site is live. When uploading, you can leave out the `content` and `tools` folders: they're only used on your Mac (nothing in them is private; the spreadsheet holds the same text as the site).
+- **Take the site offline:** Settings → Pages → Unpublish site in the repository.
+- **New Mac:** copy the website folder and the `~/.ssh/nimishu_website_deploy` key files, then double-click `tools/Turn on auto-update.command`. Or ask Claude to set it up again with a fresh key.
+- **HTTPS:** GitHub issues the certificate itself. "Enforce HTTPS" is ticked in Settings → Pages.
